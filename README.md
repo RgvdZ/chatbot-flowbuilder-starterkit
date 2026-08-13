@@ -214,5 +214,5 @@ Contributions are welcome! Please open issues or submit pull requests for improv
 
 **Rugved Patil**
 - Email: by.rugved@gmail.com
-- LinkedIn: [Rugved-Patil](www.linkedin.com/in/rugved-patil-40197527b)
+- LinkedIn: [Rugved-Patil](https://www.linkedin.com/in/rugved-patil-40197527b/)
 - GitHub: [Rugved-Patil](https://github.com/RgvdZ/)
