@@ -212,7 +212,7 @@ Contributions are welcome! Please open issues or submit pull requests for improv
 
 # Author
 
-**Denish Sharma**
+**Rugved Patil**
 - Email: by.rugved@gmail.com
-- LinkedIn: [denish-sharma](www.linkedin.com/in/rugved-patil-40197527b)
-- GitHub: [denish-sharma](https://github.com/RgvdZ/)
+- LinkedIn: [Rugved-Patil](www.linkedin.com/in/rugved-patil-40197527b)
+- GitHub: [Rugved-Patil](https://github.com/RgvdZ/)
